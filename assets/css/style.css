@@ -1,0 +1,455 @@
+/* VARIÁVEIS GLOBAIS */
+/*root cria váriaveis que poderão ser aproveitadas ao longo do arquivo CSS*/
+:root {
+    /*Cores Gerais*/
+    --background-color: #f4f7fb;
+    --surface-color: #ffffff;
+    --text-color: #1f2937;
+    --primary-color: #2563eb;
+    --secondary-color: #3b82f6;
+    --border-color: #d1d5db;
+
+    /* Sombras */
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+
+    /* Bordas */
+    --border-radius: 10px;
+
+    /*Cores Seções*/
+    --hero-color: #ffffff;
+    --about-color: #ffffff;
+    --education-color: #f8fafc;
+    --portfolio-color: #ffffff;
+    --contact-color: #f8fafc;
+    --footer-color: #111827;
+}
+
+/* DARK-MODE */
+.dark-mode {
+    --background-color: #111827;
+    --surface-color: #1f2937;
+    --text-color: #f4f4f5;
+    --primary-color: #60a5fa;
+    --secondary-color: #3b82f6;
+    --border-color: #374151;
+
+    --hero-color: #1f2937;
+    --about-color: #111827;
+    --education-color: #1f2937;
+    --portfolio-color: #111827;
+    --contact-color: #1f2937;
+    --footer-color: #000000;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    /* faz o click no menu rolar suavemente*/
+    scroll-behavior: smooth;
+}
+
+/* De forma geral, define fonte, cor de fundo e espaçamento entre linhas dentro de todo o corpo(body)*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    /*Aplicando as variáveis criadas*/
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* LAYOUT GERAL*/
+
+section {
+    padding: 60px 20px;
+    /* Cria um espaçamento durante a navegação para que o título não fique escondido atrás do menu fixo */
+    scroll-margin-top: 80px;
+}
+
+.section-content {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    /*Remove o sublinhado dos links*/
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+ul {
+    /*remove os pontos padrões da lista*/
+    list-style: none;
+}
+
+/* TIPOGRAFIA */
+/* Definirá como os titulos e parágrafos irão se comportar */
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+/* HEADER E NAVEGAÇÃO */
+
+header {
+    background-color: var(--hero-color);
+    box-shadow: var(--box-shadow);
+}
+
+nav {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--text-color);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+nav button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+/* HERO E APRESENTAÇÃO */
+
+#hero {
+    background-color: var(--hero-color);
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#hero img {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--primary-color);
+}
+
+.hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.hero-content h2 {
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+}
+
+.hero-content a {
+    display: inline-block; /* Transforma o link em um botão */
+    margin-top: 10px;
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-radius: var(--border-radius);
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.hero-content a:hover {
+    background-color: var(--secondary-color);
+}
+
+/* SOBRE E FORMAÇÃO */
+
+#about {
+    background-color: var(--about-color);
+}
+
+#education {
+    background-color: var(--education-color);
+}
+
+#about .section-content,
+#education .section-content {
+    background-color: var(--surface-color);
+    padding: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+#about p {
+    text-align: justify;
+}
+
+#education .section-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Transforma o conteudo em blocos próprios*/
+    gap: 30px;
+}
+
+#education .section-content h2 {
+    grid-column: 1 / -1; /* Faz o titulo ocupar toda a largura da grade */
+}
+
+.course, 
+.skills {
+    margin-top: 0;
+    padding: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: var(--surface-color);
+    box-shadow: var(--box-shadow);
+}
+
+.course h3,
+.skills h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.course li,
+.skills li {
+    margin-bottom: 10px;
+}
+
+.course strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.course span {
+    display: block;
+    color: #6b7280;
+}
+
+/* PORTFÓLIO */
+
+#portfolio {
+    background-color: var(--portfolio-color);
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Aplica aos 3 cards de uma só vez*/
+    gap: 30px;
+}
+
+.project-card {
+    background-color: var(--surface-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    color: var(--primary-color);
+}
+
+.technologies {
+    margin: 20px 0;
+}
+
+.technologies ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.technologies li {
+    background-color: var(--background-color);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+.project-card a {
+    display: block; /* Transforma o link em botão */
+    width: fit-content; /* Centraliza o botão no card */
+    margin: 20px auto 0;
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: #fff;
+    border-radius: var(--border-radius);
+    transition: background-color 0.3s;
+}
+
+.project-card a:hover {
+    background-color: var(--secondary-color);
+}
+
+/* CONTATO */
+
+#contact {
+    background-color: var(--contact-color);
+}
+
+#contact .section-content {
+    background-color: var(--surface-color);
+    padding: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+form {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    resize: vertical;    
+}
+
+form button {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: var(--secondary-color);
+}
+
+/* RESPONSIVIDADE */
+/* Ajustar a tela para se adequar a dispositivos móveis */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav ul {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #navigation-menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    #navigation-menu.show {
+        display: flex;
+    }
+
+    #menu-button {
+        display: block;
+        color: var(--text-color);
+    }
+
+    #education .section-content {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #hero img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .section-content {
+        padding: 25px;
+    }
+}
+
+#menu-button {
+    color: var(--text-color);
+}
