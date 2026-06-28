@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    
+    <!-- Faz a página se adaptar aos diferentes tipos de tela -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+    <!-- Descrição da página para mecanismos de busca -->
+    <meta name ="description" content="Portfólio pessoal de Leonardo Oliveira da Silva, estudante de Análise e Desenvolvimento de Sistemas">
+
+    <!-- Título que aparece na aba do navegador -->
+    <title>Portfólio | Leonardo Oliveira da Silva</title>
+
+    <!-- Importa o arquivo css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    
+    <!-- Cabeçalho da página -->
+    <header>
+        <nav>
+
+            <!-- Título que leva o nome do desenvolvedor -->
+            <h1>Leonardo Oliveira</h1>
+
+            <!-- Menú de navegação -->
+            <ul id="navigation-menu">
+               <!-- Uma lista( <li> ) pra cada item, para facilitar a estilização, manipulação com JavaScript e a manutenção do código -->
+               <li><a href="#about">Sobre</a></li>
+
+               <li><a href="#education">Formação</a></li>
+
+               <li><a href="#portfolio">Portfólio</a></li>
+
+               <li><a href="#contact">Contato</a></li>
+            </ul>
+
+            <!-- Botão para troca de temas Claro/Escuro -->
+            <button type="button" id="theme-button">🌙</button>
+            
+            <!-- Botão para menú responsivo -->
+            <button type="button" id="menu-button">☰</button>
+
+        </nav>
+
+        <!-- Seção de Apresentação do desenvolvedor da página -->
+        <section id="hero">
+            
+            <!-- Foto do desenvolvedor -->
+            <img src="assets/images/leonardo.jpg" alt="Foto Leonardo Oliveira">
+
+            <!--Div utilizada para agrupar os elementos textuais e facilitar a estilização com CSS -->
+            <div class="hero-content">
+
+                <!-- Nome do desenvolvedor como subtitulo para essa seção -->
+                <h2>Leonardo Oliveira da Silva</h2>
+                
+                <!-- Descrição breve do desenvolvedor em parágrafos -->
+                <p>Estudante de Análise e Desenvolvimento de Sistemas, amante de jogos de videogame, atualmente estudando desenvolvimento web mas com grande interesse por back-end, desenvolvimento mobile e IA</p>
+
+                <!-- um link que leva às redes profissionais -->
+                <a href="https://github.com/leonardoOsilva" target="_blank">GitHub</a>
+
+            </div>            
+
+
+        </section> 
+
+    </header>
+
+    <!-- Conteúdo principal da página -->
+    <main> 
+
+        <!-- Seção Sobre Mim -->
+        <section id="about">
+
+            <!-- Esta div tem o mesmo objetivo da utilizada no Header, e será repetida como um padrão nas demais seções -->        
+            <div class="section-content">
+                <h2>Sobre Mim</h2>
+                <p>Olá! Me chamo Leonardo Oliveira da Silva, estudante do segundo semestre do curso de Análise e Desenvolvimento de Sistemas. Tenho um grande interesse pela área de tecnologia, onde busco desenvolver meus conhecimentos em programação, lógica e desenvolvimento de sistemas.</p>
+
+                <p>Tenho videogames em geral como hobby principal, e por meio deste passei a me interessar e me aproximar mais do universo da tecnologia e programação. Atualmente estou construindo minha base em desenvolvimento web, com foco em HTML, CSS e JavaScript e também em linguagens voltadas à lógica como Java e Python. Mesmo com forte inclinação a querer me especializar no back-end, não descarto conhecimento e futuramente almejo me tornar um profissional full-stack.</p>
+            </div>
+
+        </section>
+
+        <!-- Seção Formação -->
+        <section id="education">
+            <div class="section-content">
+                <h2>Formação</h2>
+                <!-- Div usada com o mesmo objetivo das anteriores, mas agora de forma mais localizada e não genérica -->
+                <div class="course">
+                    <h3>Curso</h3>
+                    <ul>
+                        <li>
+                            <!-- Tags utilizadas para dar uma enfase melhor ao conteúdo dessa lista e facilitar estilizações futuras no CSS-->
+                            <strong>Análise e Desenvolvimento de Sistemas</strong>
+                            <span>Segundo semestre</span>
+                            <span>Modalidade EAD</span>
+                        </li>
+                        
+                    </ul>                    
+                </div>
+                <div class="skills">
+                    <h3>Conhecimentos</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>Banco de Dados (MySQL)</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Seção Portfólio -->
+        <section id="portfolio">
+            <div class="section-content">
+                <h2>Portfólio</h2>
+
+                <!--Div para agrupar todos os cards em um container para facilitar estilização no CSS posteriormente -->
+                <div class="portfolio-grid">
+                
+                    <!-- Card projeto 1 -->
+                    <!-- Tag utilizada para representar um conteúdo independente. Será replicado para cada item do portfólio -->
+                    <article class="project-card">
+                        <img src="assets/images/numero_secreto.png" alt="cadeado com números">
+                        <h3>Jogo do Número Secreto</h3>
+                        <p>jogo web de adivinhação com número aleatório, interação com usuário e lógica em JavaScript.</p>
+                        <div class="technologies">
+                            <ul>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>  
+                            </ul>
+                        </div>
+
+                        <!-- Um link para a página onde esta localizado o projeto a ser exibido -->
+                        <a href="https://github.com/leonardoOsilva/jogo-do-numero-secreto" target="_blank">Ver Projeto</a>
+                    </article>
+
+                    <!-- Card projeto 2 -->
+                    <article class="project-card">
+                        <img src="assets/images/cofrinho.png" alt="porquinho de cofrinho">
+                        <h3>Cofrinho</h3>
+                        <p>Aplicação em Java orientada a objetos que simula um cofrinho virtual com suporte a múltiplas moedas e conversão de valores para real.</p>
+                        <div class="technologies">
+                            <ul>
+                            <li>Java</li>
+                            <li>POO</li>
+                            <li>ArrayList</li>  
+                            </ul>
+                        </div>
+
+                        <a href="https://github.com/leonardoOsilva/cofrinho" target="_blank">Ver Projeto</a>
+                    </article>                
+
+                    <!-- Card projeto 3 -->
+                    
+                    <article class="project-card">
+                        <img src="assets/images/python.png" alt="Simbolo do Python">
+                        <h3>Fundamentos Python</h3>
+                        <p>Exercícios e práticas desenvolvidas em Python para fortalecer a lógica de programação e os principais conceitos da linguagem.</p>
+                        <div class="technologies">
+                            <ul>
+                            <li>Python</li>
+                            <!-- <li>Lógica de Programação</li> -->
+                            <li>Jupyter Notebook</li>  
+                            </ul>
+                        </div>
+
+                        <a href="https://github.com/leonardoOsilva/fundamentos-python" target="_blank">Ver Projeto</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contact">
+            <div class="section-content">
+                <h2>Contato</h2>
+
+                <!-- Criação de um formulário com a tag <form>. Divs com class criadas para facilitar manipulação pelo JavaScript e estilização CSS -->
+                <form  id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="nome" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+
+                        <!-- Utilizado para escrever mensagens grandes, diferente do input que é mais objetivo, com recursos de visualização próprios que melhoram a experiência do usuário -->
+                        <textarea id="message" name="mensagem" rows="6" placeholder="Digite sua mensagem" required></textarea>
+                    </div>
+
+                    <button type="submit">Enviar</button>
+                </form>  
+            </div>
+        </section> 
+
+    </main>
+    
+    <!-- Rodapé da página -->
+    <footer>
+
+    </footer>
+    
+
+    <!-- Importa o arquivo JavaScript -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
